@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Fiz</h1>
-<h3 align="center">CTO @ Brozkey · Technical Director @ Nearbiz Tech · 10x Tokenmaxxer</h3>
+<h3 align="center">CTO @ Brozkey · 10x Tokenmaxxer</h3>
 
 <p align="center">
   <a href="https://f12.gg"><img src="https://img.shields.io/badge/f12.gg-000000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="f12.gg" /></a>
@@ -14,7 +14,6 @@
 ### 🚀 Now
 
 - 💈 **CTO @ Brozkey** — architected a 5-platform ecosystem for barbers (**Battleground, NearCut, BHub Academy, B360, Hairbot**) serving **500+ active barbers**, plus **BrozOS**, our internal operating system.
-- 🛠️ **Technical Director @ Nearbiz Tech** — Brozkey's tech consulting arm, shipping AI chatbots, advocacy platforms and SaaS builds for enterprise clients.
 - 🎓 Running **NIX (Nearbiz Internship eXperience)** — a 6-month program that takes junior devs to founding-engineer level through AI-augmented pair programming.
 - 🤖 All-in on **AI-augmented engineering** with Claude Code and Markdown Engineering.
 
